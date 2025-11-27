@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Better Instagram — Drag & Swap</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Arrange Images by drag and drop</h1>
+
+  <div id="container">
+    <!-- Each outer element has id="dragN" (used by Cypress simulated mouse events).
+         Each inner box has id="divN" (test requirement). Each inner box contains an <img>. -->
+    <div id="drag1" class="draggable" role="listitem">
+      <div id="div1" class="photo"><img src="https://images.unsplash.com/photo-1531123414780-f93ad8c680c0?auto=format&fit=crop&w=400&q=60" alt="img1" draggable="false"></div>
+    </div>
+
+    <div id="drag2" class="draggable" role="listitem">
+      <div id="div2" class="photo"><img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=60" alt="img2" draggable="false"></div>
+    </div>
+
+    <div id="drag3" class="draggable" role="listitem">
+      <div id="div3" class="photo"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=400&q=60" alt="img3" draggable="false"></div>
+    </div>
+
+    <div id="drag4" class="draggable" role="listitem">
+      <div id="div4" class="photo"><img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?auto=format&fit=crop&w=400&q=60" alt="img4" draggable="false"></div>
+    </div>
+
+    <div id="drag5" class="draggable" role="listitem">
+      <div id="div5" class="photo"><img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=400&q=60" alt="img5" draggable="false"></div>
+    </div>
+
+    <div id="drag6" class="draggable" role="listitem">
+      <div id="div6" class="photo"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=400&q=60" alt="img6" draggable="false"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
